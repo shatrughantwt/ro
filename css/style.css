@@ -2082,6 +2082,8 @@ footer {
   }
 
   .mobile-services-dropdown a {
+    display: block;
+    width: 100%;
     font-size: 1.1rem;
     color: var(--grey);
   }
