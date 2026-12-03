@@ -60,9 +60,15 @@ nav { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; g
 header:not(.solid) :focus-visible, .hero :focus-visible { outline-color: #fff; }
 @media (max-width: 560px) {
   :root { --nav-h: 113px; }
-  nav { grid-template-columns: 1fr auto; row-gap: 8px; }
+  nav { grid-template-columns: minmax(0, 1fr) auto; row-gap: 8px; }
   .links { grid-row: 2; grid-column: 1 / -1; justify-content: center; }
   .actions { grid-column: 2; grid-row: 1; }
+}
+@media (max-width: 380px) {
+  .logo { gap: 7px; font-size: 18px; }
+  .logo img { width: 36px; height: 36px; }
+  .actions { gap: 6px; }
+  #join { display: none; }
 }
 
 /* Hero slider, runs under the navbar */
